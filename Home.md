@@ -59,4 +59,4 @@ The data we need to store is the long url and its mapping short urls. The data d
 1. It uses leader-follower protocol, making it possible to use replicas for heavy reading.
 1. MongoDB ensures atomicity in concurrent write operations and avoids collisions by returning duplicate-key errors for record-duplication issues.
 
-
+<img width="947" alt="tiny_url_design" src="https://github.com/toextendmylimits/system_design/assets/10056698/489205ec-9ecf-4342-b58e-05860e97f0a3">
